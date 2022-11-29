@@ -26,17 +26,29 @@
 
 ## Project Outline
 1. intro / home page prompt login 
+
    a. login for existing users 
+
    b. login for creating account
+
 2. Home page (says hello to profile)
+
    a. settings
+
    b. profile link
+
       i. show user profile
+
    c. edit existing items
+
       i. shows folders fo existing items, little settings symbol next to each individual item
+
       ii. delete symbol
+
    d. add new items
+
       i. prompts new folder or add to existing folder
+
       ii. then prompts product info, remind me date
 
 
