@@ -1,1 +1,2 @@
-Welcome to the what2keep wiki!
+# What is What2Keep?
+In a consumerist world, it is sometimes difficult to manage all the stuff that you accumulate over time, especially when most of the stuff that you own you hardly ever use. What2Keep is a mobile app that serves as an inventory of your stuff, as well as a tracker for how often you use the things that you own.
