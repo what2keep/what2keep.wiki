@@ -1,4 +1,5 @@
-# Here are the Product Vision and User Stories from the early development of What2Keep. These were created between October 14 and 17 of 2022.
+# Here are the Product Vision and User Stories from the early development of What2Keep. 
+These were created between October 14 and 17 of 2022.
 
 ## Product Vision
 **For** a homeowner/apartment-owner/anyone with stuff **Who** wants to reduce the amount of stuff they have **The** (declutter app: name tbd) **is an** inventory/mindfulness web app **That** records how much they use / enjoy using their things and recommends what to keep / throw away **Unlike** Sortly (https://www.sortly.com/industries/) **Our Product** is more individual-focused and helps users both record what stuff they have / recognize what they need or don’t need.
@@ -26,29 +27,17 @@
 
 ## Project Outline
 1. intro / home page prompt login 
-
-   a. login for existing users 
-
-   b. login for creating account
-
+* login for existing users 
+* login for creating account
 2. Home page (says hello to profile)
-
-   a. settings
-
-   b. profile link
-
-      i. show user profile
-
-   c. edit existing items
-
-      i. shows folders fo existing items, little settings symbol next to each individual item
-
-      ii. delete symbol
-
-   d. add new items
-
-      i. prompts new folder or add to existing folder
-
-      ii. then prompts product info, remind me date
+* settings
+* profile link
+   * show user profile
+* edit existing items
+   * shows folders fo existing items, little settings symbol next to each individual item
+   * delete symbol
+* add new items
+   * prompts new folder or add to existing folder
+   * then prompts product info, remind me date
 
 
